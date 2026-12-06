@@ -10,4 +10,19 @@
     <string name="rpi5_send_command" translatable="false">Send command</string>
     <string name="rpi5_receive_data" translatable="false">Receive data</string>
     <string name="rpi5_button_not_implemented" translatable="false">%1$s: not implemented yet</string>
+    <!-- Admin button: shows or hides the system bars after a 4-digit passkey. -->
+    <string name="rpi5_admin" translatable="false">Admin</string>
+    <!--
+        The admin passkey (exactly 4 digits). It is stored in plain text in the APK, so treat it
+        as a deterrent for end users, not as real security.
+    -->
+    <string name="rpi5_admin_passkey" translatable="false">1234</string>
+    <string name="rpi5_admin_dialog_title_show" translatable="false">Admin: show system bars</string>
+    <string name="rpi5_admin_dialog_title_hide" translatable="false">Admin: hide system bars</string>
+    <string name="rpi5_admin_passkey_hint" translatable="false">4-digit passkey</string>
+    <string name="rpi5_admin_ok" translatable="false">OK</string>
+    <string name="rpi5_admin_cancel" translatable="false">Cancel</string>
+    <string name="rpi5_admin_wrong_passkey" translatable="false">Wrong passkey</string>
+    <string name="rpi5_admin_bars_shown" translatable="false">System bars shown</string>
+    <string name="rpi5_admin_bars_hidden" translatable="false">System bars hidden</string>
 </resources>

@@ -87,6 +87,8 @@ public class CarLauncher extends FragmentActivity {
     private ViewGroup mMapsCard;
     // RPI5_CAR: refreshes the system health panel on the custom home screen.
     private SystemHealthMonitor mSystemHealthMonitor;
+    // RPI5_CAR: Admin button, toggles the system bars after a passkey check.
+    private AdminModeController mAdminModeController;
 
     @VisibleForTesting
     CarLauncherViewModel mCarLauncherViewModel;
@@ -203,6 +205,13 @@ public class CarLauncher extends FragmentActivity {
         }
         setupPlaceholderButton(R.id.send_command_button, R.string.rpi5_send_command);
         setupPlaceholderButton(R.id.receive_data_button, R.string.rpi5_receive_data);
+
+        View adminButton = findViewById(R.id.admin_button);
+        if (adminButton != null) {
+            mAdminModeController = new AdminModeController(this);
+            mAdminModeController.applyDefaultIfUnset();
+            adminButton.setOnClickListener(v -> mAdminModeController.onAdminClicked());
+        }
     }
 
     private void setupPlaceholderButton(int buttonId, int labelResId) {
@@ -263,6 +272,9 @@ public class CarLauncher extends FragmentActivity {
         super.onDestroy();
         TaskStackChangeListeners.getInstance().unregisterTaskStackListener(mTaskStackListener);
         unregisterTosContentObserver();
+        if (mAdminModeController != null) {
+            mAdminModeController.release();
+        }
         release();
     }
 

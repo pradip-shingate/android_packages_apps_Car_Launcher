@@ -66,6 +66,8 @@
     <!-- Permission to send notifications -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"/>
+    <!-- RPI5_CAR: AdminModeController writes the system bar visibility global setting. -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
     <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
     <!-- Permission to create RemoteCarTaskView -->
     <uses-permission android:name="android.car.permission.MANAGE_CAR_SYSTEM_UI"/>
