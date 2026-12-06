@@ -16,7 +16,7 @@
         The admin passkey (exactly 4 digits). It is stored in plain text in the APK, so treat it
         as a deterrent for end users, not as real security.
     -->
-    <string name="rpi5_admin_passkey" translatable="false">1234</string>
+    <string name="rpi5_admin_passkey" translatable="false">2550</string>
     <string name="rpi5_admin_dialog_title_show" translatable="false">Admin: show system bars</string>
     <string name="rpi5_admin_dialog_title_hide" translatable="false">Admin: hide system bars</string>
     <string name="rpi5_admin_passkey_hint" translatable="false">4-digit passkey</string>
