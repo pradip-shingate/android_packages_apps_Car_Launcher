@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Nodelytic
+
+    SPDX-License-Identifier: Apache-2.0
+-->
 <!-- RPI5_CAR: resources for the custom home screen (layout/rpi5_home_dashboard.xml). -->
 <resources>
     <dimen name="rpi5_home_margin">24dp</dimen>

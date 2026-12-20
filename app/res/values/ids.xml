@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+    Copyright (C) 2026 Nodelytic
+
+    SPDX-License-Identifier: Apache-2.0
+-->
+<!--
     RPI5_CAR: these ids used to be declared by the home screen containers in
     layout/car_launcher.xml and layout-land/car_launcher.xml, which are commented out for a
     custom launcher UI. They are still referenced by overlayable.xml, CarLauncher.java and the

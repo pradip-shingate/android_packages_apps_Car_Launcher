@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+    Copyright (C) 2026 Nodelytic
+
+    SPDX-License-Identifier: Apache-2.0
+-->
+<!--
     RPI5_CAR: custom home screen content, included by both car_launcher.xml layouts.
     A system health panel at the top left, with a "Send command" button below it on the left
     and a "Receive data" button on the right, plus an "Admin" button at the top right that
